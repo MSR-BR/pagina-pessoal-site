@@ -1,0 +1,12 @@
+body[data-slug="cv"] .cv-contents{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:32px 0 56px}
+body[data-slug="cv"] .cv-contents a{color:#245b45;text-decoration:underline;text-underline-offset:4px}
+body[data-slug="cv"] .cv-section{border-top:1px solid #cbd4cd;padding:36px 0;scroll-margin-top:120px}
+body[data-slug="cv"] .cv-section>h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 28px}
+body[data-slug="cv"] .cv-section h3,body[data-slug="cv"] .cv-section h4{font-size:1.1rem;line-height:1.45;margin:28px 0 10px}
+body[data-slug="cv"] .cv-section p,body[data-slug="cv"] .cv-section li{font-size:1rem;line-height:1.7;color:#26382f}
+body[data-slug="cv"] .cv-section mark{color:inherit!important;background:transparent!important}
+body[data-slug="cv"] .cv-section figure:has(table){overflow:auto}
+body[data-slug="cv"] .cv-section table{width:100%;min-width:720px;border-collapse:collapse;font-size:.9rem}
+body[data-slug="cv"] .cv-section td{padding:12px;border:1px solid #ccd4ce;vertical-align:top}
+body[data-slug="cv"] .cv-section ul{padding-left:24px}
+@media print{body[data-slug="cv"] .site-header,body[data-slug="cv"] .site-footer,body[data-slug="cv"] .route-grid,body[data-slug="cv"] .page-progress{display:none}body[data-slug="cv"] .cv-section{break-before:auto}body[data-slug="cv"]{background:white!important}}

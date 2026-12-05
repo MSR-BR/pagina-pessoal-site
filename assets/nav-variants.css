@@ -1,0 +1,286 @@
+/* Navigation and information-architecture studies for T04 Oxide Monograph. */
+
+.utility-nav,
+.context-nav { display: none; }
+
+/* N01 — Original Cascade intentionally keeps the T04 baseline. */
+
+/* N02 — Academic Domains: semantic families and a calmer top bar. */
+html[data-nav="academic-domains"] .site-header {
+  top: 0;
+  width: 100%;
+  border: 0;
+  border-bottom: 4px solid #cf5a37;
+  background: #38231c;
+  box-shadow: 0 8px 0 rgba(56, 35, 28, .12);
+}
+
+html[data-nav="academic-domains"] .header-inner {
+  width: min(calc(100% - 48px), 1460px);
+  min-height: 92px;
+  margin: auto;
+}
+
+html[data-nav="academic-domains"] .primary-nav a,
+html[data-nav="academic-domains"] .primary-nav summary {
+  padding-inline: 13px;
+  font-size: 13px;
+}
+
+html[data-nav="academic-domains"] .primary-nav > details > summary {
+  border-left: 1px solid rgba(244, 233, 220, .15);
+}
+
+html[data-nav="academic-domains"] .hero-home,
+html[data-nav="academic-domains"] .page-hero { padding-top: 178px; }
+
+/* N03 — Dual Tier: institutional utility row plus primary navigation. */
+html[data-nav="dual-tier"] .site-header {
+  top: 0;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: #38231c;
+}
+
+html[data-nav="dual-tier"] .header-inner {
+  width: min(calc(100% - 48px), 1460px);
+  min-height: 126px;
+  flex-wrap: wrap;
+  align-content: center;
+  margin: auto;
+  padding-top: 38px;
+}
+
+html[data-nav="dual-tier"] .utility-nav {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 max(24px, calc((100% - 1412px) / 2));
+  border-bottom: 1px solid rgba(244, 233, 220, .2);
+  background: #261611;
+  color: #c9b5a4;
+  font: 600 10px/1 var(--body);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+html[data-nav="dual-tier"] .utility-nav div { display: flex; gap: 18px; }
+html[data-nav="dual-tier"] .utility-nav a { color: #e9d9ca; text-decoration: none; }
+html[data-nav="dual-tier"] .brand-copy small { display: none; }
+html[data-nav="dual-tier"] .primary-nav a,
+html[data-nav="dual-tier"] .primary-nav summary { font-size: 13px; }
+html[data-nav="dual-tier"] .hero-home,
+html[data-nav="dual-tier"] .page-hero { padding-top: 212px; }
+
+/* N04 — Mega Atlas: few top-level domains with wide atlas panels. */
+html[data-nav="mega-atlas"] .site-header {
+  top: 18px;
+  width: min(calc(100% - 36px), 1420px);
+  border: 2px solid #38231c;
+  background: #eadfce;
+  box-shadow: 10px 10px 0 rgba(56, 35, 28, .18);
+}
+
+html[data-nav="mega-atlas"] .brand,
+html[data-nav="mega-atlas"] .primary-nav a,
+html[data-nav="mega-atlas"] .primary-nav summary { color: #38231c; }
+
+html[data-nav="mega-atlas"] .brand-mark { border-color: #38231c; }
+html[data-nav="mega-atlas"] .brand-mark span { background: #38231c; }
+html[data-nav="mega-atlas"] .primary-nav > details > summary { min-height: 54px; padding-inline: 18px; border-left: 1px solid rgba(56,35,28,.2); }
+html[data-nav="mega-atlas"] .header-cta { background: #9d341f; }
+
+html[data-nav="mega-atlas"] .primary-nav > .menu-level-0 > .menu-panel {
+  position: fixed;
+  top: 104px;
+  left: 50%;
+  width: min(calc(100vw - 72px), 1160px);
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px 24px;
+  transform: translateX(-50%);
+  border: 2px solid #38231c;
+  background: #eadfce;
+  box-shadow: 14px 14px 0 rgba(56,35,28,.22);
+}
+
+html[data-nav="mega-atlas"] .primary-nav > .menu-level-0 > .menu-panel a,
+html[data-nav="mega-atlas"] .primary-nav > .menu-level-0 > .menu-panel summary { color: #38231c; border-bottom: 1px solid rgba(56,35,28,.14); }
+html[data-nav="mega-atlas"] .primary-nav > .menu-level-0 > .menu-panel a:hover { color: #9d341f; background: rgba(157,52,31,.06); }
+
+/* N05 — Left Catalogue: permanent scholarly index. */
+@media (min-width: 1021px) {
+  html[data-nav="left-catalogue"] .site-header {
+    top: 18px;
+    bottom: 18px;
+    left: 18px;
+    width: 286px;
+    transform: none;
+    border: 2px solid #38231c;
+    border-radius: 0;
+    background: #38231c;
+    box-shadow: 10px 10px 0 rgba(56,35,28,.18);
+  }
+
+  html[data-nav="left-catalogue"] .header-inner {
+    height: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 24px 18px;
+  }
+
+  html[data-nav="left-catalogue"] .brand { padding-bottom: 22px; border-bottom: 1px solid rgba(244,233,220,.22); }
+  html[data-nav="left-catalogue"] .primary-nav { width: 100%; display: grid; align-content: start; gap: 2px; margin: 12px 0 0; }
+  html[data-nav="left-catalogue"] .primary-nav > a,
+  html[data-nav="left-catalogue"] .primary-nav > details > summary { width: 100%; justify-content: space-between; padding-inline: 12px; font-size: 14px; }
+  html[data-nav="left-catalogue"] .primary-nav > .menu-level-0 > .menu-panel { top: 0; left: calc(100% + 20px); background: #38231c; }
+  html[data-nav="left-catalogue"] .header-cta { width: 100%; margin-top: auto; background: #eadfce; color: #38231c; }
+  html[data-nav="left-catalogue"] .hero,
+  html[data-nav="left-catalogue"] .site-main,
+  html[data-nav="left-catalogue"] .site-footer { margin-left: 304px; }
+  html[data-nav="left-catalogue"] .hero-inner { gap: 56px; }
+  html[data-nav="left-catalogue"] .hero-copy h1 { font-size: clamp(4.2rem, 8vw, 7.6rem); }
+}
+
+/* N06 — Section Tabs: primary domains plus a persistent context row. */
+html[data-nav="section-tabs"] .site-header {
+  top: 0;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: #38231c;
+}
+
+html[data-nav="section-tabs"] .header-inner {
+  width: min(calc(100% - 48px), 1460px);
+  min-height: 82px;
+  margin: auto;
+}
+
+html[data-nav="section-tabs"] .context-nav {
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  border-top: 1px solid rgba(244,233,220,.2);
+  border-bottom: 3px solid #cf5a37;
+  background: #eadfce;
+}
+
+html[data-nav="section-tabs"] .context-nav a {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 20px;
+  border-left: 1px solid rgba(56,35,28,.18);
+  color: #38231c;
+  font: 700 12px/1 var(--body);
+  text-decoration: none;
+}
+
+html[data-nav="section-tabs"] .context-nav a:last-child { border-right: 1px solid rgba(56,35,28,.18); }
+html[data-nav="section-tabs"] .context-nav a:hover { background: rgba(157,52,31,.08); color: #9d341f; }
+html[data-nav="section-tabs"] .hero-home,
+html[data-nav="section-tabs"] .page-hero { padding-top: 210px; }
+
+/* N07 — Compact Index: fewer decisions at first glance. */
+html[data-nav="compact-index"] .site-header {
+  top: 18px;
+  width: min(calc(100% - 36px), 1040px);
+  border: 2px solid #38231c;
+  background: #eadfce;
+  box-shadow: 9px 9px 0 #cf5a37;
+}
+
+html[data-nav="compact-index"] .brand-copy small { display: none; }
+html[data-nav="compact-index"] .brand,
+html[data-nav="compact-index"] .primary-nav a,
+html[data-nav="compact-index"] .primary-nav summary { color: #38231c; }
+html[data-nav="compact-index"] .brand-mark { width: 36px; height: 36px; border-color: #38231c; }
+html[data-nav="compact-index"] .brand-mark span { background: #38231c; }
+html[data-nav="compact-index"] .primary-nav a,
+html[data-nav="compact-index"] .primary-nav summary { padding-inline: 15px; font-size: 14px; }
+html[data-nav="compact-index"] .header-cta { padding-inline: 14px; }
+html[data-nav="compact-index"] .menu-panel { background: #eadfce; }
+html[data-nav="compact-index"] .menu-panel a,
+html[data-nav="compact-index"] .menu-panel summary { color: #38231c; }
+
+/* N08 — Research First: a stacked masthead led by scientific work. */
+html[data-nav="research-first"] .site-header {
+  top: 0;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: #38231c;
+}
+
+html[data-nav="research-first"] .header-inner {
+  width: min(calc(100% - 48px), 1460px);
+  min-height: 136px;
+  flex-wrap: wrap;
+  margin: auto;
+  padding: 14px 0;
+}
+
+html[data-nav="research-first"] .brand { min-width: 280px; }
+html[data-nav="research-first"] .brand-mark { width: 52px; height: 52px; }
+html[data-nav="research-first"] .brand-copy strong { font-size: 18px; }
+html[data-nav="research-first"] .header-cta { margin-left: auto; }
+html[data-nav="research-first"] .primary-nav {
+  order: 4;
+  width: 100%;
+  justify-content: flex-start;
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid rgba(244,233,220,.2);
+}
+
+html[data-nav="research-first"] .primary-nav a,
+html[data-nav="research-first"] .primary-nav summary { min-height: 34px; padding: 0 14px; font-size: 13px; }
+html[data-nav="research-first"] .hero-home,
+html[data-nav="research-first"] .page-hero { padding-top: 220px; }
+
+@media (max-width: 1240px) {
+  html[data-nav="academic-domains"] .primary-nav a,
+  html[data-nav="academic-domains"] .primary-nav summary,
+  html[data-nav="dual-tier"] .primary-nav a,
+  html[data-nav="dual-tier"] .primary-nav summary,
+  html[data-nav="section-tabs"] .primary-nav a,
+  html[data-nav="section-tabs"] .primary-nav summary,
+  html[data-nav="research-first"] .primary-nav a,
+  html[data-nav="research-first"] .primary-nav summary { padding-inline: 8px; font-size: 11px; }
+}
+
+@media (max-width: 1020px) {
+  html[data-nav] .utility-nav { display: none; }
+  html[data-nav] .context-nav { overflow-x: auto; justify-content: flex-start; }
+  html[data-nav] .context-nav a { white-space: nowrap; }
+  html[data-nav="left-catalogue"] .hero,
+  html[data-nav="left-catalogue"] .site-main,
+  html[data-nav="left-catalogue"] .site-footer { margin-left: 0; }
+  html[data-nav="academic-domains"] .site-header,
+  html[data-nav="dual-tier"] .site-header,
+  html[data-nav="mega-atlas"] .site-header,
+  html[data-nav="section-tabs"] .site-header,
+  html[data-nav="compact-index"] .site-header,
+  html[data-nav="research-first"] .site-header { top: 10px; width: calc(100% - 20px); border: 1px solid rgba(244,233,220,.22); }
+  html[data-nav="dual-tier"] .header-inner,
+  html[data-nav="research-first"] .header-inner { min-height: 66px; padding: 8px 10px; }
+  html[data-nav="section-tabs"] .context-nav { position: absolute; top: calc(100% + 8px); right: 0; left: 0; border: 1px solid #38231c; }
+  html[data-nav="academic-domains"] .hero-home,
+  html[data-nav="academic-domains"] .page-hero,
+  html[data-nav="dual-tier"] .hero-home,
+  html[data-nav="dual-tier"] .page-hero,
+  html[data-nav="section-tabs"] .hero-home,
+  html[data-nav="section-tabs"] .page-hero,
+  html[data-nav="research-first"] .hero-home,
+  html[data-nav="research-first"] .page-hero { padding-top: 150px; }
+  html[data-nav="mega-atlas"] .primary-nav > .menu-level-0 > .menu-panel { position: static; width: auto; display: block; transform: none; border: 0; box-shadow: none; }
+}
+

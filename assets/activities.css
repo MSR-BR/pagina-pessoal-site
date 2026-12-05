@@ -1,0 +1,38 @@
+/* The archive is a reading surface, with rows rather than a card per record. */
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .wp-content {display:block;font-size:17px;line-height:1.8}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page {width:100%;max-width:1000px;margin:0 auto;color:var(--ink)}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page :is(h2,h3,h4) {color:var(--ink);font-family:var(--display);font-weight:500;letter-spacing:-.025em;text-align:left}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page h2 {margin:56px 0 22px;padding-top:20px;border-top:1px solid var(--line-strong);font-size:clamp(2rem,3.7vw,3rem);line-height:1.15}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page > h2:first-child {margin-top:0;padding-top:0;border-top:0}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page :is(h2,h3,h4) strong {font-weight:inherit}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page p {margin:0 0 20px;padding:0;border:0;background:transparent;box-shadow:none;color:var(--ink);font-size:17px;line-height:1.85;overflow-wrap:anywhere}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-list {margin:0 0 30px;padding:0;list-style:none}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-list li {margin:0;padding:20px 0;border-bottom:1px solid var(--line);color:var(--ink);line-height:1.7;overflow-wrap:anywhere}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-list li:first-child {padding-top:0}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-list strong {font-weight:inherit;color:inherit}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page a {color:var(--accent);text-underline-offset:.2em;overflow-wrap:anywhere}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page figure {max-width:100%;margin:28px 0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page .wp-block-table {overflow-x:auto;border:1px solid var(--line-strong)}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page table {width:100%;min-width:800px;margin:0;border:0;background:var(--surface);font-size:14px;line-height:1.6}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page :is(th,td) {padding:16px;vertical-align:top;border-color:var(--line);color:var(--ink)}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page th {color:var(--bg);background:var(--ink)}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page th strong {color:inherit}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-table-section td {background:var(--surface-strong);font-size:16px}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-resources {margin:40px 0;padding:30px;border:1px solid var(--line-strong);background:var(--surface);box-shadow:6px 6px 0 var(--line)}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-resources h2 {margin-top:0;padding-top:0;border-top:0}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-resources h3 {margin:28px 0 14px;font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.35}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-resources .wp-block-file {display:flex;flex-wrap:wrap;gap:16px;margin:0;padding:0 0 24px;border:0;border-bottom:1px solid var(--line);background:transparent;box-shadow:none}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-resources .wp-block-file__button {background:var(--accent);color:#fff!important;border-color:var(--accent)}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .lecture-player {width:100%;aspect-ratio:16/9;background:var(--ink)}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .lecture-player iframe {display:block;width:100%;height:100%;border:0}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .lecture-play {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:100%;height:100%;border:0;background:linear-gradient(135deg,#162c25,#28483c);color:#f4f7f0;cursor:pointer}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .lecture-play svg {width:64px;height:64px;transition:transform .2s}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .lecture-play::after {content:'YouTube';font:600 12px/1.4 var(--body);letter-spacing:.1em}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .lecture-play:hover svg {transform:scale(1.08)}
+html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .lecture-play:focus-visible {outline:3px solid var(--accent);outline-offset:4px}
+@media(max-width:680px){
+ html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .wp-content,
+ html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-page p {font-size:16px}
+ html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-list li {padding:17px 0}
+ html[data-theme="oxide-monograph"] body[data-activities="true"][data-slug] .activity-resources {padding:22px}
+}

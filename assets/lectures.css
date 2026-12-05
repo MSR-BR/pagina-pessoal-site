@@ -1,0 +1,66 @@
+/* Lecture content uses the selected template's tokens; page canvas is not a card. */
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-layout {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;
+  max-width:1040px;margin:0 auto;
+}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card {
+  min-width:0;max-width:none;margin:0;padding:30px;
+  border:1px solid var(--line-strong);background:var(--surface);
+  box-shadow:6px 6px 0 var(--line);color:var(--ink);
+}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card-wide,
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-divider,
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-resource-grid {grid-column:1/-1;min-width:0}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-divider {margin:30px 0 0}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-divider :is(h2,h3) {margin:0;font-size:clamp(2rem,4vw,3rem);font-weight:500;line-height:1.12}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card :is(h2,h3) {
+  margin:0 0 20px;padding:0 0 16px;border-bottom:1px solid var(--line);
+  font-family:var(--display);font-size:clamp(1.55rem,2.8vw,2.15rem);
+  font-weight:500;line-height:1.2;color:var(--ink);text-align:left;
+}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card :is(h2,h3) strong {font-weight:inherit}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card p {margin:0 0 16px;color:var(--ink);line-height:1.8;text-align:left;overflow-wrap:anywhere}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card > :last-child {margin-bottom:0}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card a {color:var(--accent);overflow-wrap:anywhere}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card li {color:var(--ink)}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card :is(span,mark)[class*="color"] {color:inherit;background:transparent}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card .has-text-align-center {text-align:left}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-resource-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] a.lecture-resource {display:block;text-decoration:none;line-height:1.65}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] a.lecture-resource:hover {border-color:var(--accent)}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] a.lecture-resource strong {display:inline-block;margin-bottom:10px;color:var(--accent)}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card figure {
+  max-width:100%;margin:0;padding:0;border:0;border-radius:0;
+  background:transparent;box-shadow:none;
+}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card figure img {
+  width:auto;height:auto;max-width:100%;max-height:540px;border-radius:0;object-fit:contain;
+}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-video {display:flex;flex-direction:column;gap:16px}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-player {width:100%;aspect-ratio:16/9;background:#101916}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-player iframe {display:block;width:100%;height:100%;min-height:0;border:0}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-play {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:100%;height:100%;border:0;color:#f4f7f0;background:linear-gradient(135deg,#162c25,#28483c);cursor:pointer}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-play svg {width:64px;height:64px;transition:transform .2s}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-play::after {content:'YouTube';font:600 12px/1.4 var(--body);letter-spacing:.1em}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-play:hover svg {transform:scale(1.08)}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-play:focus-visible {outline:3px solid var(--accent);outline-offset:4px}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-recordings {grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-recordings .lecture-card {padding:12px}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-video figcaption {padding:0;margin:0;color:var(--ink);font-size:17px;line-height:1.55}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card .wp-block-file {display:flex;flex-wrap:wrap;margin:0;padding:12px 0;border:0;background:transparent;box-shadow:none}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card .wp-block-file__button {background:var(--accent);color:#fff!important;border-color:var(--accent)}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card .wp-block-table {overflow-x:auto}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card table {margin:0;background:transparent;min-width:360px}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card th {background:var(--ink);color:var(--bg)}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card td {color:var(--ink)}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card .wp-block-gallery {display:block}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card .blocks-gallery-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0;list-style:none}
+html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card .blocks-gallery-item {padding:0;margin:0;min-width:0}
+@media(max-width:760px){
+ html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-layout,
+ html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-resource-grid,
+ html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-recordings {grid-template-columns:minmax(0,1fr)}
+ html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card {padding:22px}
+ html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-divider {margin-top:20px}
+ html[data-theme="oxide-monograph"] body[data-page-type="lecture"] .lecture-card .blocks-gallery-grid {grid-template-columns:minmax(0,1fr)}
+}
