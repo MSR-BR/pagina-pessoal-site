@@ -1,7 +1,8 @@
 {
-  "sourceCommit": "6c8dde8817d149946ea3e788e4ad05a812aaa039",
+  "sourceCommit": "bc5d2dd89f459e1b0d2e6917fb4e3f1537b2797c",
   "approvedContentCommit": "bf575920f5eb6b05faa5d0f070480ef76bf1fece",
-  "generatedAt": "2026-12-05T21:47:00.170Z",
-  "indexable": false,
-  "pageCount": 48
+  "generatedAt": "2026-12-05T22:18:47.228Z",
+  "indexable": true,
+  "analyticsEnabled": false,
+  "pageCount": 71
 }

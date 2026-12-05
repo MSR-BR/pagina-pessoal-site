@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://msr-br.github.io/pagina-pessoal-site/sitemap.xml
