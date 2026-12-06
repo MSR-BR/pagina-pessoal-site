@@ -1,8 +1,10 @@
 {
-  "sourceCommit": "3bd29a8def549f4b72089e6f4cac53a36bb094fd",
+  "sourceCommit": "40db8b3aeb2f556131466ef600e1f75a57e0b7c9",
   "approvedContentCommit": "bf575920f5eb6b05faa5d0f070480ef76bf1fece",
-  "generatedAt": "2026-12-06T01:07:07.969Z",
+  "generatedAt": "2026-12-06T20:32:14.734Z",
   "indexable": true,
+  "version": "2026.12.06.1",
+  "releaseDate": "2026-12-06",
   "analyticsEnabled": false,
   "pageCount": 71
 }
