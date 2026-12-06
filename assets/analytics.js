@@ -25,8 +25,7 @@
   let referrer='';try{const u=new URL(document.referrer);referrer=u.origin+(u.origin===location.origin && u.pathname.startsWith(prefix)?u.pathname:'');}catch{}
   const pageContext={page_location:safeUrl.href,page_referrer:referrer,page_title:document.title};
   gtag('set',pageContext);
-  gtag('config',id,{send_page_view:false,...pageContext,cookie_prefix:'mreis_personal',cookie_path:prefix,cookie_domain:'none',allow_google_signals:false,allow_ad_personalization_signals:false});
-  gtag('event','page_view',pageContext);
+  gtag('config',id,{send_page_view:true,...pageContext,cookie_prefix:'mreis_personal',cookie_path:prefix,cookie_domain:'none',allow_google_signals:false,allow_ad_personalization_signals:false});
   const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);document.head.append(script);
  }
  const style=document.createElement('style');

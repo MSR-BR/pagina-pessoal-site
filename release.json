@@ -1,9 +1,9 @@
 {
-  "sourceCommit": "e3f62a58959d913cae66a02ab47bbe9ebc930313",
+  "sourceCommit": "7a6c662acbb0156f1fb83d0c82272648f65fc61d",
   "approvedContentCommit": "bf575920f5eb6b05faa5d0f070480ef76bf1fece",
-  "generatedAt": "2026-12-06T21:03:51.702Z",
+  "generatedAt": "2026-12-06T21:16:43.967Z",
   "indexable": true,
-  "version": "2026.12.06.2",
+  "version": "2026.12.06.3",
   "releaseDate": "2026-12-06",
   "analyticsEnabled": true,
   "pageCount": 71
