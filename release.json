@@ -1,9 +1,9 @@
 {
-  "sourceCommit": "bc1d1e1d7715a946f0909b279f72366b953d8702",
-  "approvedContentCommit": "bc1d1e1d7715a946f0909b279f72366b953d8702",
-  "generatedAt": "2026-12-08T13:43:05.198Z",
+  "sourceCommit": "a7e51274b15b7d1a2ef518e448ef0eddc8c71ccd",
+  "approvedContentCommit": "a7e51274b15b7d1a2ef518e448ef0eddc8c71ccd",
+  "generatedAt": "2026-12-08T16:24:49.805Z",
   "indexable": true,
-  "version": "2026.12.08.1",
+  "version": "2026.12.08.2",
   "releaseDate": "2026-12-08",
   "analyticsEnabled": true,
   "pageCount": 71
