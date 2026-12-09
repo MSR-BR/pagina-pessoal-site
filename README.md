@@ -3,7 +3,7 @@
 Published website: https://msr-br.github.io/pagina-pessoal-site/
 
 This repository contains the generated public website only.
-Site and CV release 2026.12.08.2 (2026-12-08).
+Site and CV release 2026.12.09.1 (2026-12-09).
 
 GitHub Pages source: main branch, repository root, .nojekyll.
 WordPress migration status: active.
